@@ -1,6 +1,5 @@
 <h1 align="center">Fexzen</h1>
 
-<p align="center"><strong>Fortune meets focus.</strong></p>
 <p align="center"><em>Quiet mind. Curious soul.</em></p>
 
 ---
